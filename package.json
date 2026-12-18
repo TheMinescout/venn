@@ -13,9 +13,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-   "@supabase/supabase-js": "^2.103.0",
+    "@supabase/supabase-js": "^2.103.0",
     "ical.js": "^2.2.1",
-    "lucide-react": "^1.92.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
